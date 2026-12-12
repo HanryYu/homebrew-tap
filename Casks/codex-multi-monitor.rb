@@ -1,6 +1,6 @@
 cask "codex-multi-monitor" do
-  version "0.7.23"
-  sha256 "3327d055aae585d1a1c70096295f6cb5685cb6be29e4c28720035c4072cd5ddc"
+  version "0.7.29"
+  sha256 "a466610b0a27c5720bb3d22e61a39432df6facc45f81b78b9102742943d5b7f1"
 
   url "https://github.com/HanryYu/codex_multi_monitor/releases/download/v#{version}/CodexMonitor-#{version}.dmg"
   name "CodexMonitor"

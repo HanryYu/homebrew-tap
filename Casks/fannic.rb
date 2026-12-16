@@ -1,6 +1,6 @@
 cask "fannic" do
-  version "1.0.0"
-  sha256 "5e302ff1c34b149a1f652a17b5ed305d6f86f8d020399773be3d3c48fd6044b4"
+  version "1.0.1"
+  sha256 "5e5b839ceefd3ba12bbc8c23db800099037c597f6515f45b5e69c0e5df9324a8"
 
   url "https://github.com/HanryYu/Fannic/releases/download/v#{version}/Fannic-#{version}-arm64.dmg"
   name "Fannic"
